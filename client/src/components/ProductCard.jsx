@@ -82,7 +82,7 @@ export const ProductCard = ({ product, onSearch }) => {
         </div>
 
         {/* Tags */}
-        {product.tags && product.tags.length > 0 && (
+        /* {product.tags && product.tags.length > 0 && (
           <div className="flex flex-wrap gap-1 mb-4">
             {product.tags.map((tag) => (
               <button
@@ -98,7 +98,7 @@ export const ProductCard = ({ product, onSearch }) => {
               </button>
             ))}
           </div>
-        )}
+        )} */
 
         {/* Footer */}
         <div className="flex items-center justify-between mt-auto pt-4 border-t border-slate-50">
