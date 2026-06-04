@@ -81,24 +81,8 @@ export const ProductCard = ({ product, onSearch }) => {
           <span className="text-xs font-bold text-slate-500">{product.rating}</span>
         </div>
 
-        {/* Tags */}
-        /* {product.tags && product.tags.length > 0 && (
-          <div className="flex flex-wrap gap-1 mb-4">
-            {product.tags.map((tag) => (
-              <button
-                key={tag}
-                onClick={(e) => {
-                  e.preventDefault();
-                  e.stopPropagation();
-                  if (onSearch) onSearch(tag);
-                }}
-                className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-slate-50 text-slate-500 border border-slate-100 hover:bg-[#F0EAFF] hover:text-[#3a0ca3] hover:border-[#3a0ca3]/10 transition-all duration-200 cursor-pointer hover:scale-[1.02] active:scale-[0.98]"
-              >
-                #{tag}
-              </button>
-            ))}
-          </div>
-        )} */
+    
+    
 
         {/* Footer */}
         <div className="flex items-center justify-between mt-auto pt-4 border-t border-slate-50">
